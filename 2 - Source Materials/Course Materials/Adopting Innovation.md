@@ -1,0 +1,4 @@
+- [[Innovation and its relevance to business performance]]
+- [[Theories and models of innovation]]
+- [[Phases in the innovation life cycle of a typical product or service]]
+- [[The different adoption patterns of innovation]]

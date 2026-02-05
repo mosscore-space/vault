@@ -1,0 +1,4 @@
+- [[Risks and uncertainties associated with innovation that may affect business performance]]
+- [[Potential causes of failure in innovation activities]]
+- [[Legal and ethical issues that can pose risks to innovation performance]]
+- [[Key ethical issues pertaining to innovation and the implications for corporate social responsibility and governance]]

@@ -1,0 +1,236 @@
+{
+  "main": {
+    "id": "1b30b176c5ed8f23",
+    "type": "split",
+    "children": [
+      {
+        "id": "397dcad08a1a568a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5c2fe0f2dcfeb558",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "0 - Homepage/Dashboard.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Dashboard"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "0eba83986e92ae84",
+    "type": "split",
+    "children": [
+      {
+        "id": "16baf405809f6ba2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "86210923616d29e4",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "byCreatedTimeReverse",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "7a9eb96129940a02",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:Dark_Acadimia",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "af42c39c9a891b10",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "9515ed62dea58788",
+    "type": "split",
+    "children": [
+      {
+        "id": "30e0d9ab36d176d3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6aae3852d34fd27a",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Welcome.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Welcome"
+            }
+          },
+          {
+            "id": "5b08d5b1d227a672",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Welcome.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Welcome"
+            }
+          },
+          {
+            "id": "b72bf75195f06c4f",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "a9ff1d3d253ed1da",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "f01659a7e175ce4e",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Welcome.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Welcome"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "iconic:Open rulebook": false
+    }
+  },
+  "active": "5c2fe0f2dcfeb558",
+  "lastOpenFiles": [
+    "0 - Homepage/Book view.base",
+    "2 - Source Materials/Course Materials/Bachelor of Accounting and Business.md",
+    "0 - Homepage/Dashboard.md",
+    "2 - Source Materials/Course Materials/BUS L6-004 - Innovation and Business Performance MOC.md",
+    "2 - Source Materials/Course Materials/Measuring Business Performance.md",
+    "5 - Templates/Course Note tem.md",
+    "5 - Templates/Raw Note tem.md",
+    "5 - Templates/Book tem.md",
+    "2 - Source Materials/Course Materials/Gen L6-001 - Critical Thinking MOC.md",
+    "2 - Source Materials/Course Materials/Managing Risk in Innovation.md",
+    "2 - Source Materials/Course Materials/Managing and Measuring Innovation.md",
+    "2 - Source Materials/Course Materials/Adopting Innovation.md",
+    "2 - Source Materials/Course Materials/PM L7-003 - Programme and Portfolio Management MOC.md",
+    "2 - Source Materials/Course Materials/GEN L7-002 - Research Methods MOC.md",
+    "7 - dump/banner dump/76ca4f715b013ff2b9dbb713bc1528d4.gif",
+    "7 - dump/banner dump/Unconfirmed 454198.crdownload",
+    "7 - dump/banner dump",
+    "7 - dump",
+    "0 - Homepage/Untitled",
+    "2 - Source Materials/Course Materials",
+    "1 - Raw Notes/Youtube/How to Analyze Books Like a Renaissance scholar.md",
+    "3 - Tags/Reading.md",
+    "3 - Tags/Book Analysis.md",
+    "1 - Raw Notes/Youtube",
+    "2 - Source Materials/Books/The Secret History.md",
+    "Untitled.base",
+    "1 - Raw Notes",
+    "3 - Tags/Literary Fiction.md",
+    "3 - Tags/Thriller.md",
+    "3 - Tags/Contemporary.md",
+    "3 - Tags/Mystery.md",
+    "3 - Tags/Fiction.md",
+    "3 - Tags/Dark Academia.md",
+    "0 - Homepage",
+    "03-10-2002.md",
+    "4 - Templates/Books tem.md"
+  ]
+}

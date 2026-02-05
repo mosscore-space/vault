@@ -1,0 +1,11 @@
+views:
+  - type: cards
+    name: View
+    filters:
+      and:
+        - file.folder == "2 - Source Materials/Books"
+    order:
+      - file.name
+      - Author
+    image: note.CoverUrl
+    imageAspectRatio: 1.5
