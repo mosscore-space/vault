@@ -7,7 +7,7 @@ banner_lock: true
 
 # Courses
 [[Bachelor of Accounting and Business]]
-
+[[Assignment]]
 
 # Book view
 [[Book view.base]]

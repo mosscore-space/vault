@@ -33,13 +33,15 @@
     "0 - Homepage": {
       "icon": "lucide-home",
       "unsynced": [
-        "cc5260acaaa8ad05"
+        "cc5260acaaa8ad05",
+        "3cb9bb91a9cfcdb9"
       ]
     },
     "0 - Homepage/Book view.base": {
       "icon": "lucide-book-text",
       "unsynced": [
-        "cc5260acaaa8ad05"
+        "cc5260acaaa8ad05",
+        "3cb9bb91a9cfcdb9"
       ]
     },
     "0 - Homepage/Dashboard.md": {
@@ -48,43 +50,50 @@
     "1 - Raw Notes": {
       "icon": "lucide-notebook-pen",
       "unsynced": [
-        "cc5260acaaa8ad05"
+        "cc5260acaaa8ad05",
+        "3cb9bb91a9cfcdb9"
       ]
     },
     "2 - Source Materials": {
       "icon": "lucide-book-open",
       "unsynced": [
-        "cc5260acaaa8ad05"
+        "cc5260acaaa8ad05",
+        "3cb9bb91a9cfcdb9"
       ]
     },
     "3 - Tags": {
       "icon": "lucide-tags",
       "unsynced": [
-        "cc5260acaaa8ad05"
+        "cc5260acaaa8ad05",
+        "3cb9bb91a9cfcdb9"
       ]
     },
     "4 - Indexes": {
       "icon": "lucide-tag",
       "unsynced": [
-        "cc5260acaaa8ad05"
+        "cc5260acaaa8ad05",
+        "3cb9bb91a9cfcdb9"
       ]
     },
     "5 - Templates": {
       "icon": "lucide-layout-template",
       "unsynced": [
-        "cc5260acaaa8ad05"
+        "cc5260acaaa8ad05",
+        "3cb9bb91a9cfcdb9"
       ]
     },
     "6 - Zettlekasten": {
       "icon": "lucide-atom",
       "unsynced": [
-        "cc5260acaaa8ad05"
+        "cc5260acaaa8ad05",
+        "3cb9bb91a9cfcdb9"
       ]
     },
     "7 - dump": {
       "icon": "lucide-trash-2",
       "unsynced": [
-        "cc5260acaaa8ad05"
+        "cc5260acaaa8ad05",
+        "3cb9bb91a9cfcdb9"
       ]
     }
   },

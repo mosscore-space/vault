@@ -13,8 +13,32 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0 - Homepage/Dashboard.md",
-                "mode": "preview",
+                "file": "4 - Indexes/Assignment.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "byModifiedTime",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Assignment"
+            }
+          },
+          {
+            "id": "3fca9d58647172e9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "2 - Source Materials/Course Materials/PM L7-003 - Programme and Portfolio Management MOC.md",
+                "mode": "source",
                 "source": false,
                 "backlinks": true,
                 "backlinkOpts": {
@@ -28,10 +52,11 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Dashboard"
+              "title": "PM L7-003 - Programme and Portfolio Management MOC"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -88,7 +113,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 200
   },
   "right": {
     "id": "9515ed62dea58788",
@@ -194,43 +219,44 @@
       "iconic:Open rulebook": false
     }
   },
-  "active": "5c2fe0f2dcfeb558",
+  "active": "3fca9d58647172e9",
   "lastOpenFiles": [
-    "0 - Homepage/Book view.base",
+    "2 - Source Materials/Course Materials/Introduction to projects, Programme and Portfolio.md",
+    "2 - Source Materials/Course Materials/Relationship between portfolio, programme, project management and organizational project management.md",
+    "2 - Source Materials/Course Materials/PM L7-003 - Programme and Portfolio Management MOC.md",
+    "2 - Source Materials/Course Materials/project management and organisational project management.md",
+    "4 - Indexes/Assignment.md",
     "2 - Source Materials/Course Materials/Bachelor of Accounting and Business.md",
-    "0 - Homepage/Dashboard.md",
-    "2 - Source Materials/Course Materials/BUS L6-004 - Innovation and Business Performance MOC.md",
-    "2 - Source Materials/Course Materials/Measuring Business Performance.md",
-    "5 - Templates/Course Note tem.md",
-    "5 - Templates/Raw Note tem.md",
-    "5 - Templates/Book tem.md",
+    "2 - Source Materials/Course Materials/GEN L7-002 - Research Methods MOC.md",
     "2 - Source Materials/Course Materials/Gen L6-001 - Critical Thinking MOC.md",
+    "2 - Source Materials/Course Materials/Introduction of critical thinking and types of reasoning skills.md",
+    "2 - Source Materials/Course Materials/BUS L6-004 - Innovation and Business Performance MOC.md",
     "2 - Source Materials/Course Materials/Managing Risk in Innovation.md",
     "2 - Source Materials/Course Materials/Managing and Measuring Innovation.md",
     "2 - Source Materials/Course Materials/Adopting Innovation.md",
-    "2 - Source Materials/Course Materials/PM L7-003 - Programme and Portfolio Management MOC.md",
-    "2 - Source Materials/Course Materials/GEN L7-002 - Research Methods MOC.md",
+    "2 - Source Materials/Course Materials/Measuring Business Performance.md",
+    "0 - Homepage/Dashboard.md",
+    "5 - Templates/Course Note tem.md",
+    "Relationship between portfolio/programme",
+    "Relationship between portfolio",
+    "2 - Source Materials/Course Materials/project management and organizational project management.md",
+    "1 - Raw Notes/Youtube/How to Analyze Books Like a Renaissance scholar.md",
+    "0 - Homepage/Book view.base",
+    "5 - Templates/Raw Note tem.md",
+    "5 - Templates/Book tem.md",
     "7 - dump/banner dump/76ca4f715b013ff2b9dbb713bc1528d4.gif",
     "7 - dump/banner dump/Unconfirmed 454198.crdownload",
     "7 - dump/banner dump",
     "7 - dump",
     "0 - Homepage/Untitled",
     "2 - Source Materials/Course Materials",
-    "1 - Raw Notes/Youtube/How to Analyze Books Like a Renaissance scholar.md",
     "3 - Tags/Reading.md",
     "3 - Tags/Book Analysis.md",
     "1 - Raw Notes/Youtube",
     "2 - Source Materials/Books/The Secret History.md",
     "Untitled.base",
-    "1 - Raw Notes",
     "3 - Tags/Literary Fiction.md",
     "3 - Tags/Thriller.md",
-    "3 - Tags/Contemporary.md",
-    "3 - Tags/Mystery.md",
-    "3 - Tags/Fiction.md",
-    "3 - Tags/Dark Academia.md",
-    "0 - Homepage",
-    "03-10-2002.md",
-    "4 - Templates/Books tem.md"
+    "3 - Tags/Contemporary.md"
   ]
 }

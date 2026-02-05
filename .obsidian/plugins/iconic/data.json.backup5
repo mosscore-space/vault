@@ -29,11 +29,82 @@
   },
   "appIcons": {},
   "tabIcons": {},
-  "fileIcons": {},
+  "fileIcons": {
+    "0 - Homepage": {
+      "icon": "lucide-home",
+      "unsynced": [
+        "cc5260acaaa8ad05"
+      ]
+    },
+    "0 - Homepage/Book view.base": {
+      "icon": "lucide-book-text",
+      "unsynced": [
+        "cc5260acaaa8ad05"
+      ]
+    },
+    "0 - Homepage/Dashboard.md": {
+      "icon": "lucide-chrome"
+    },
+    "1 - Raw Notes": {
+      "icon": "lucide-notebook-pen",
+      "unsynced": [
+        "cc5260acaaa8ad05"
+      ]
+    },
+    "2 - Source Materials": {
+      "icon": "lucide-book-open",
+      "unsynced": [
+        "cc5260acaaa8ad05"
+      ]
+    },
+    "3 - Tags": {
+      "icon": "lucide-tags",
+      "unsynced": [
+        "cc5260acaaa8ad05"
+      ]
+    },
+    "4 - Indexes": {
+      "icon": "lucide-tag",
+      "unsynced": [
+        "cc5260acaaa8ad05"
+      ]
+    },
+    "5 - Templates": {
+      "icon": "lucide-layout-template",
+      "unsynced": [
+        "cc5260acaaa8ad05"
+      ]
+    },
+    "6 - Zettlekasten": {
+      "icon": "lucide-atom",
+      "unsynced": [
+        "cc5260acaaa8ad05"
+      ]
+    },
+    "7 - dump": {
+      "icon": "lucide-trash-2",
+      "unsynced": [
+        "cc5260acaaa8ad05"
+      ]
+    }
+  },
   "bookmarkIcons": {},
   "tagIcons": {},
   "propertyIcons": {},
   "ribbonIcons": {},
-  "fileRules": [],
+  "fileRules": [
+    {
+      "id": "rWYkz",
+      "name": "Untitled rule",
+      "match": "all",
+      "conditions": [
+        {
+          "source": "name",
+          "operator": "contains"
+        }
+      ],
+      "enabled": true
+    }
+  ],
   "folderRules": []
 }
